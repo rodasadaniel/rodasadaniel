@@ -1,4 +1,4 @@
-sophmore studying biomedical engineering (ee) @ the university of southern california
+sophmore studying biomedical engineering (ee emphasis) @ the university of southern california
 interested in machine learning, neuroengineering, medical devices, and computational biology.
 
 currently:
