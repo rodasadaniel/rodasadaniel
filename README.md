@@ -1,14 +1,8 @@
-sophmore studying biomedical engineering (ee emphasis) @ the university of southern california
-interested in machine learning, neuroengineering, medical devices, and computational biology.
+>>> currently = "somewhere between silicon and synapses"
+ 
+major = "first-gen Eritrean studying EE + CE @ USC on the circuits + devices track"
+lab_role = "undergraduate team lead — neural modeling + cortical prostheses lab"
+projects = ["Neural Interfaces", "Cortical Prostheses", "Applied ML", "&& ... the systems that connect them"]
 
-currently:
-- incoming undergraduate research lead @ the neural modeling & interface lab @ usc
-- incoming office assistant @ usc tac
-- texas instruments engineer your future participant
-- building machine learning and bioinstrumentation projects
-projects:
-- single-cell annotation using machine learning
-- thermodilution analysis for cardiac output
-
-links:
-[linkedin](https://www.linkedin.com/in/rodas-daniel/) <> [email](rodas.d2006@gmail.com)
+>>> awards = "1st place winner in Texas Instruments semiconductor strategy case-study competition"
+>>> programs = "Adobe student ambassador & QuestBridge scholar"
